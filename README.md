@@ -52,11 +52,10 @@
 
 | Раздел | Билеты | Конспекты |
 | --- | --- | --- |
-| [эмбединги](<материалы с moodle/Эмбединги/темы.md>) | 5 (частично: one-hot, Word2Vec, GloVe, FastText) | [Кодирование слов](<материалы с moodle/Эмбединги/Кодирование слов.md>) |
+| [эмбединги](<материалы с moodle/Эмбединги/темы.md>) | 5 (частично: one-hot, Word2Vec, GloVe, FastText), 6–8 (основы нейросетей) | [Кодирование слов](<материалы с moodle/Эмбединги/Кодирование слов.md>), [Speech and Language Processing. Neural Networks](<материалы с moodle/Эмбединги/Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All.md>) ([перевод на русский](<материалы с moodle/Эмбединги/Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All (перевод на русский).md>)) |
 | [LSTM и Transformer](<материалы с moodle/LSTM и Transformer/темы.md>) | 5.6–5.8, 6.1–6.3, 7, 8 | [Рекуррентная сеть](<материалы с moodle/LSTM и Transformer/Рекуррентная сеть.md>), [Трансформер](<материалы с moodle/LSTM и Transformer/Трансформер.md>) |
 | [Большие языковые модели](<материалы с moodle/Большие языковые модели/темы.md>) | 14.1–14.4, «Проблемы и ограничения» | [LLM (Large Language Model)](<материалы с moodle/Большие языковые модели/LLM (Large Language Model).md>) |
 | [информационный поиск](<материалы с moodle/Информационный поиск/темы.md>) | 9–13 | [Информационный поиск](<материалы с moodle/Информационный поиск/Информационный поиск.md>), [Индексы](<материалы с moodle/Информационный поиск/Индексы.md>), [Метрики](<материалы с moodle/Информационный поиск/Метрики.md>), [Модель_Яндекс](<материалы с moodle/Информационный поиск/Модель_Яндекс.md>) |
 | [Технология Rag](<материалы с moodle/Технология Rag/темы.md>) | 12 | [RAG](<материалы с moodle/Технология Rag/RAG.md>), [RAG-Applied RAG Architectures](<материалы с moodle/Технология Rag/RAG-Applied RAG Architectures.md>) |
 
 - Билеты 1–4: отдельного раздела в `материалы с moodle/` нет; темы частично пересекаются с конспектом «Кодирование слов».
-- В `Эмбединги/` также лежит PDF `Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All.pdf` без `.md`-конспекта.
