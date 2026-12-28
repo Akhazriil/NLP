@@ -7,7 +7,7 @@
     - SentencePiece (Сава)
 4. Языковая модель (биграммная, n-граммная) (Сава)
 5. Методы построения эмбеддингов слов, текста:
-    - [One hot encoding](билеты/5.1_one_hot_encoding.md) (Марк)
+    - [One-hot encoding](билеты/5.1_one_hot_encoding.md) (Марк)
     - Модель tf-idf (разновидности: BM25 и другие) (Сава)
     - Модель Word2Vec (CBOW, Skip-gram, Negative Sampling, Hierarchical Softmax, Дерево Хаффмана) (Сава)
     - Модель GloVe (Сава)
