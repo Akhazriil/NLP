@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ah-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="560" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">Byte Pair Encoding (BPE)</text>
+  <text x="40" y="70" font-size="14" fill="#475569">Обучение словаря слияний и кодирование текста подсловами</text>
+
+  <text x="40" y="108" font-size="15" fill="#0f172a" font-weight="bold">Обучение</text>
+
+  <rect x="40" y="126" width="208" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="126" width="208" height="36" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="144" y="149" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Корпус</text>
+  <text x="56" y="186" font-size="13" fill="#334155">Текст с частотами слов</text>
+  <text x="56" y="208" font-size="13" fill="#334155">маркер конца слова</text>
+
+  <line x1="248" y1="178" x2="268" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="272" y="126" width="208" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="272" y="126" width="208" height="36" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="376" y="149" font-size="14" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Начальный словарь</text>
+  <text x="288" y="186" font-size="13" fill="#334155">Символы или байты</text>
+  <text x="288" y="208" font-size="13" fill="#334155">+ токен конца слова</text>
+
+  <line x1="480" y1="178" x2="500" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="504" y="126" width="208" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="504" y="126" width="208" height="36" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="608" y="149" font-size="14" fill="#92400e" font-weight="bold" text-anchor="middle">Частоты пар</text>
+  <text x="520" y="186" font-size="13" fill="#334155">Соседние пары токенов</text>
+  <text x="520" y="208" font-size="13" fill="#334155">взвешены частотой слов</text>
+
+  <line x1="712" y1="178" x2="732" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="736" y="126" width="208" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="736" y="126" width="208" height="36" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="840" y="149" font-size="14" fill="#5b21b6" font-weight="bold" text-anchor="middle">Слияние</text>
+  <text x="752" y="186" font-size="13" fill="#334155">Самая частая пара</text>
+  <text x="752" y="208" font-size="13" fill="#334155">→ новый токен словаря</text>
+
+  <path d="M840 230 L840 252 L608 252 L608 236" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah-orange)"/>
+  <text x="724" y="270" font-size="12" fill="#b45309">повторять до достижения размера словаря |V|</text>
+
+  <line x1="944" y1="178" x2="964" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="968" y="126" width="208" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="968" y="126" width="208" height="36" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1072" y="149" font-size="14" fill="#166534" font-weight="bold" text-anchor="middle">Словарь BPE</text>
+  <text x="984" y="186" font-size="13" fill="#334155">Подслова + правила</text>
+  <text x="984" y="208" font-size="13" fill="#334155">и порядок слияний</text>
+
+  <line x1="40" y1="302" x2="1176" y2="302" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="40" y="334" font-size="15" fill="#0f172a" font-weight="bold">Кодирование текста</text>
+
+  <rect x="40" y="352" width="240" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="352" width="240" height="34" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="160" y="374" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Новое слово</text>
+  <text x="160" y="410" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">newest</text>
+
+  <line x1="280" y1="398" x2="306" y2="398" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="310" y="352" width="240" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="310" y="352" width="240" height="34" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="430" y="374" font-size="14" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Разбиение на символы</text>
+  <text x="430" y="410" font-size="14" fill="#0f172a" text-anchor="middle">n | e | w | e | s | t | &lt;/w&gt;</text>
+
+  <line x1="550" y1="398" x2="576" y2="398" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="580" y="352" width="280" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="580" y="352" width="280" height="34" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="720" y="374" font-size="14" fill="#92400e" font-weight="bold" text-anchor="middle">Слияния по порядку обучения</text>
+  <text x="720" y="408" font-size="13" fill="#334155" text-anchor="middle">e + s → es</text>
+  <text x="720" y="428" font-size="13" fill="#334155" text-anchor="middle">es + t → est; est + &lt;/w&gt; → est&lt;/w&gt;</text>
+
+  <line x1="860" y1="398" x2="886" y2="398" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="890" y="352" width="286" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="890" y="352" width="286" height="34" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1033" y="374" font-size="14" fill="#166534" font-weight="bold" text-anchor="middle">Последовательность токенов</text>
+  <text x="1033" y="410" font-size="14" fill="#0f172a" text-anchor="middle">n | e | w | est&lt;/w&gt;</text>
+
+  <rect x="40" y="476" width="1136" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="60" y="501" font-size="13" fill="#334155">Байтовый BPE: алфавит из 256 байт UTF-8 — любая строка представима без OOV; частые слова становятся одним токеном, редкие делятся на подслова.</text>
+  <text x="60" y="523" font-size="13" fill="#64748b">BPE — жадный алгоритм частотных слияний; WordPiece и Unigram рассматриваются в билетах 3.2 и 3.3.</text>
+</svg>

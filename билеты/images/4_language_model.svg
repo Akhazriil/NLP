@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">Языковая модель (биграммная, n-граммная)</text>
+  <text x="40" y="70" font-size="14" fill="#475569">Марковское приближение, счётчики n-грамм, сглаживание и перплексия</text>
+
+  <text x="40" y="108" font-size="15" fill="#0f172a" font-weight="bold">Последовательность и контекст</text>
+
+  <rect x="40" y="128" width="128" height="54" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="104" y="161" font-size="14" fill="#334155" text-anchor="middle" font-weight="bold">&lt;s&gt;</text>
+  <rect x="184" y="128" width="150" height="54" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="259" y="161" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="bold">кот</text>
+  <rect x="350" y="128" width="150" height="54" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="425" y="161" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="bold">любит</text>
+  <rect x="516" y="128" width="150" height="54" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="591" y="161" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="bold">рыбу</text>
+  <rect x="682" y="128" width="128" height="54" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="746" y="161" font-size="14" fill="#334155" text-anchor="middle" font-weight="bold">&lt;/s&gt;</text>
+
+  <text x="838" y="146" font-size="13" fill="#64748b">Биграмма:</text>
+  <text x="838" y="168" font-size="13" fill="#64748b">P(wₜ | wₜ₋₁)</text>
+  <text x="838" y="192" font-size="13" fill="#64748b">Триграмма:</text>
+  <text x="838" y="214" font-size="13" fill="#64748b">P(wₜ | wₜ₋₂, wₜ₋₁)</text>
+
+  <line x1="40" y1="238" x2="1160" y2="238" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="40" y="272" font-size="15" fill="#0f172a" font-weight="bold">Обучение по корпусу</text>
+
+  <rect x="40" y="292" width="220" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="292" width="220" height="34" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="150" y="314" font-size="13.5" fill="#334155" font-weight="bold" text-anchor="middle">Корпус</text>
+  <text x="150" y="350" font-size="13" fill="#334155" text-anchor="middle">&lt;s&gt; кот ест корм &lt;/s&gt;</text>
+  <text x="150" y="370" font-size="13" fill="#334155" text-anchor="middle">и другие предложения</text>
+
+  <line x1="260" y1="338" x2="284" y2="338" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="288" y="292" width="250" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="288" y="292" width="250" height="34" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="413" y="314" font-size="13.5" fill="#92400e" font-weight="bold" text-anchor="middle">Счётчики n-грамм</text>
+  <text x="413" y="350" font-size="13" fill="#334155" text-anchor="middle">C(wₜ₋₁, wₜ), C(wₜ₋₁)</text>
+  <text x="413" y="370" font-size="13" fill="#334155" text-anchor="middle">+ маркеры &lt;s&gt;, &lt;/s&gt;</text>
+
+  <line x1="538" y1="338" x2="562" y2="338" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="566" y="292" width="280" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="566" y="292" width="280" height="34" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="706" y="314" font-size="13.5" fill="#166534" font-weight="bold" text-anchor="middle">Условные вероятности</text>
+  <text x="706" y="348" font-size="14" fill="#0f172a" text-anchor="middle">P(wₜ | wₜ₋₁) = C(wₜ₋₁, wₜ) / C(wₜ₋₁)</text>
+  <text x="706" y="370" font-size="13" fill="#64748b" text-anchor="middle">нулевые n-граммы → сглаживание</text>
+
+  <line x1="846" y1="338" x2="870" y2="338" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="874" y="292" width="286" height="92" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="874" y="292" width="286" height="34" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1017" y="314" font-size="13.5" fill="#5b21b6" font-weight="bold" text-anchor="middle">Оценка и генерация</text>
+  <text x="1017" y="348" font-size="13" fill="#334155" text-anchor="middle">P(предложение) = ∏ P(wₜ | контекст)</text>
+  <text x="1017" y="370" font-size="13" fill="#334155" text-anchor="middle">перплексия, выбор следующего слова</text>
+
+  <rect x="40" y="420" width="552" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="60" y="450" font-size="15" fill="#0f172a" font-weight="bold">Сглаживание</text>
+  <g font-size="13" fill="#334155">
+    <text x="60" y="482">• add-one: P(wₜ | wₜ₋₁) = (C(wₜ₋₁, wₜ) + 1) / (C(wₜ₋₁) + |V|)</text>
+    <text x="60" y="510">• add-k, отступ (backoff), интерполяция, Kneser-Ney</text>
+    <text x="60" y="538">• редкие слова заменяются на &lt;unk&gt;</text>
+  </g>
+
+  <rect x="616" y="420" width="544" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="636" y="450" font-size="15" fill="#0f172a" font-weight="bold">Свойства</text>
+  <g font-size="13" fill="#334155">
+    <text x="636" y="482">• контекст ограничен n−1 токенами</text>
+    <text x="636" y="510">• число параметров растёт как |V|ⁿ</text>
+    <text x="636" y="538">• перплексия ниже → модель лучше предсказывает тест</text>
+  </g>
+</svg>

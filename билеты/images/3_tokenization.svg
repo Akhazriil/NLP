@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">Токенизация текста</text>
+  <text x="40" y="70" font-size="14" fill="#475569">От сырого текста к токенам, идентификаторам и эмбеддингам</text>
+
+  <text x="40" y="108" font-size="15" fill="#0f172a" font-weight="bold">Конвейер</text>
+
+  <rect x="40" y="126" width="170" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="126" width="170" height="32" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="125" y="148" font-size="13.5" fill="#334155" font-weight="bold" text-anchor="middle">Сырой текст</text>
+  <text x="125" y="183" font-size="13" fill="#334155" text-anchor="middle">сорт шок бок</text>
+
+  <line x1="210" y1="169" x2="234" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="238" y="126" width="170" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="238" y="126" width="170" height="32" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="323" y="148" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Нормализация</text>
+  <text x="323" y="183" font-size="13" fill="#334155" text-anchor="middle">регистр, пробелы</text>
+
+  <line x1="408" y1="169" x2="432" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="436" y="126" width="170" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="436" y="126" width="170" height="32" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="521" y="148" font-size="13.5" fill="#92400e" font-weight="bold" text-anchor="middle">Токенизация</text>
+  <text x="521" y="183" font-size="13" fill="#334155" text-anchor="middle">единицы анализа</text>
+
+  <line x1="606" y1="169" x2="630" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="634" y="126" width="170" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="634" y="126" width="170" height="32" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="719" y="148" font-size="13.5" fill="#5b21b6" font-weight="bold" text-anchor="middle">Токены</text>
+  <text x="719" y="183" font-size="13" fill="#334155" text-anchor="middle">слова / подслова / символы</text>
+
+  <line x1="804" y1="169" x2="828" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="832" y="126" width="150" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="832" y="126" width="150" height="32" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="907" y="148" font-size="13.5" fill="#166534" font-weight="bold" text-anchor="middle">ID токенов</text>
+  <text x="907" y="183" font-size="13" fill="#334155" text-anchor="middle">индексы словаря</text>
+
+  <line x1="982" y1="169" x2="1006" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="1010" y="126" width="150" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="1010" y="126" width="150" height="32" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="1085" y="148" font-size="13.5" fill="#115e59" font-weight="bold" text-anchor="middle">Модель</text>
+  <text x="1085" y="183" font-size="13" fill="#334155" text-anchor="middle">эмбеддинги</text>
+
+  <line x1="40" y1="246" x2="1160" y2="246" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="40" y="278" font-size="15" fill="#0f172a" font-weight="bold">Выбор единицы токенизации</text>
+
+  <rect x="40" y="302" width="330" height="170" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="302" width="330" height="38" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="205" y="326" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Слово</text>
+  <g font-size="13" fill="#334155">
+    <text x="56" y="368">• большой словарь</text>
+    <text x="56" y="396">• короткая последовательность</text>
+    <text x="56" y="424">• слова вне словаря (OOV)</text>
+    <text x="56" y="452">• высокая интерпретируемость</text>
+  </g>
+
+  <rect x="435" y="302" width="330" height="170" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="435" y="302" width="330" height="38" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="600" y="326" font-size="14" fill="#92400e" font-weight="bold" text-anchor="middle">Подслово</text>
+  <g font-size="13" fill="#334155">
+    <text x="451" y="368">• управляемый словарь</text>
+    <text x="451" y="396">• OOV решается разбиением</text>
+    <text x="451" y="424">• учитывает морфологию</text>
+    <text x="451" y="452">• BPE, WordPiece, Unigram, SentencePiece</text>
+  </g>
+
+  <rect x="830" y="302" width="330" height="170" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="830" y="302" width="330" height="38" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="995" y="326" font-size="14" fill="#166534" font-weight="bold" text-anchor="middle">Символ</text>
+  <g font-size="13" fill="#334155">
+    <text x="846" y="368">• маленький словарь</text>
+    <text x="846" y="396">• длинная последовательность</text>
+    <text x="846" y="424">• OOV почти отсутствует</text>
+    <text x="846" y="452">• теряется смысл единиц</text>
+  </g>
+
+  <rect x="40" y="510" width="1120" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="60" y="540" font-size="14" fill="#0f172a" font-weight="bold">Специальные токены</text>
+  <text x="60" y="568" font-size="13" fill="#334155">[UNK], [CLS], [SEP], [MASK], [PAD] — BERT; &lt;s&gt;, &lt;/s&gt;, &lt;pad&gt;, ▁ — SentencePiece; OOV — слова вне словаря.</text>
+  <text x="60" y="592" font-size="12" fill="#64748b">Токенизатор, словарь и эмбеддинги должны быть согласованы; длина контекста измеряется в токенах.</text>
+</svg>

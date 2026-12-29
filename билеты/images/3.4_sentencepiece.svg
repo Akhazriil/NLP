@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="590" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">SentencePiece</text>
+  <text x="40" y="70" font-size="14" fill="#475569">Библиотека субсловной токенизации: сырой текст → ▁-разметка → модель → подслова</text>
+
+  <text x="40" y="108" font-size="15" fill="#0f172a" font-weight="bold">Конвейер</text>
+
+  <rect x="40" y="126" width="170" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="126" width="170" height="36" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="125" y="149" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Сырой текст</text>
+  <text x="125" y="190" font-size="13" fill="#334155" text-anchor="middle">сорт шок бок</text>
+  <text x="125" y="212" font-size="12" fill="#64748b" text-anchor="middle">без пре-токенизации</text>
+
+  <line x1="210" y1="178" x2="234" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="238" y="126" width="170" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="238" y="126" width="170" height="36" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="323" y="149" font-size="14" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Нормализация</text>
+  <text x="323" y="190" font-size="13" fill="#334155" text-anchor="middle">Unicode и правила</text>
+  <text x="323" y="212" font-size="12" fill="#64748b" text-anchor="middle">(NFKC / identity / TSV)</text>
+
+  <line x1="408" y1="178" x2="432" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="436" y="126" width="190" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="436" y="126" width="190" height="36" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="531" y="149" font-size="14" fill="#166534" font-weight="bold" text-anchor="middle">Метасимвол ▁</text>
+  <text x="531" y="188" font-size="13" fill="#334155" text-anchor="middle">▁сорт▁шок▁бок</text>
+  <text x="531" y="212" font-size="12" fill="#64748b" text-anchor="middle">пробел = часть текста</text>
+
+  <line x1="626" y1="178" x2="650" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="654" y="126" width="190" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="654" y="126" width="190" height="36" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="749" y="149" font-size="14" fill="#92400e" font-weight="bold" text-anchor="middle">Модель</text>
+  <text x="749" y="190" font-size="13" fill="#334155" text-anchor="middle">BPE или Unigram</text>
+  <text x="749" y="212" font-size="12" fill="#64748b" text-anchor="middle">выученный словарь</text>
+
+  <line x1="844" y1="178" x2="868" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="872" y="126" width="288" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="872" y="126" width="288" height="36" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1016" y="149" font-size="14" fill="#5b21b6" font-weight="bold" text-anchor="middle">Подслова</text>
+  <text x="1016" y="188" font-size="13" fill="#0f172a" text-anchor="middle">▁сорт | ▁ш | ок | ▁б | ок</text>
+  <text x="1016" y="212" font-size="12" fill="#64748b" text-anchor="middle">ID: [3, 5, 1, 0, 1]</text>
+
+  <rect x="40" y="300" width="552" height="168" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="60" y="332" font-size="15" fill="#0f172a" font-weight="bold">Две модели обучения</text>
+  <g font-size="13" fill="#334155">
+    <text x="60" y="366">• BPE: последовательные слияния частых пар токенов.</text>
+    <text x="60" y="394">• Unigram: EM-оценка вероятностей и прунинг словаря.</text>
+    <text x="60" y="422">• Обе модели работают с одним форматом ▁-текста.</text>
+    <text x="60" y="450">• Спецсимволы: &lt;unk&gt;, &lt;s&gt;, &lt;/s&gt;, &lt;pad&gt;.</text>
+  </g>
+
+  <rect x="616" y="300" width="544" height="168" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="636" y="332" font-size="15" fill="#0f172a" font-weight="bold">Возможности</text>
+  <g font-size="13" fill="#334155">
+    <text x="636" y="366">• Язык-независимая работа с сырым текстом.</text>
+    <text x="636" y="394">• Обратимое декодирование: ▁ → пробел.</text>
+    <text x="636" y="422">• Byte fallback для неизвестных символов.</text>
+    <text x="636" y="450">• Субсловная регуляризация и BPE-Dropout.</text>
+  </g>
+
+  <rect x="40" y="494" width="1120" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="60" y="519" font-size="13" fill="#334155">Токенизация: ▁сорт | ▁ш | ок | ▁б | ок → склеивание → ▁сорт▁шок▁бок → ▁ заменяется пробелом → «сорт шок бок».</text>
+  <text x="60" y="541" font-size="13" fill="#64748b">Новое слово «сорок» разбивается на ▁сор | ок и декодируется обратно в «сорок».</text>
+</svg>

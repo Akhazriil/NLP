@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="584" viewBox="0 0 1200 584" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ah-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">Действия над текстом</text>
+  <text x="40" y="70" font-size="14" fill="#475569">Конвейер предобработки: от сырого текста к признакам модели</text>
+
+  <rect x="32" y="120" width="176" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="32" y="120" width="176" height="48" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="120" y="150" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Сырой текст</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="46" y="196">Документы</text>
+    <text x="46" y="224">Сообщения</text>
+    <text x="46" y="252">Запросы</text>
+    <text x="46" y="280">Таблицы, логи</text>
+  </g>
+
+  <line x1="208" y1="226" x2="220" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="224" y="120" width="176" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="224" y="120" width="176" height="48" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="312" y="141" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Очистка и</text>
+  <text x="312" y="158" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="middle">нормализация</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="238" y="196">• Unicode, регистр</text>
+    <text x="238" y="224">• Пробелы, знаки</text>
+    <text x="238" y="252">• HTML, ссылки</text>
+    <text x="238" y="280">• Числа, даты, эмодзи</text>
+  </g>
+
+  <line x1="400" y1="226" x2="412" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="416" y="120" width="176" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="416" y="120" width="176" height="48" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="504" y="141" font-size="13.5" fill="#166534" font-weight="bold" text-anchor="middle">Сегментация</text>
+  <text x="504" y="158" font-size="13.5" fill="#166534" font-weight="bold" text-anchor="middle">и токенизация</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="430" y="196">• Предложения</text>
+    <text x="430" y="224">• Слова / подслова</text>
+    <text x="430" y="252">• Символы</text>
+    <text x="430" y="280">• Слова вне словаря</text>
+    <text x="446" y="298">(OOV)</text>
+  </g>
+
+  <line x1="592" y1="226" x2="604" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="608" y="120" width="176" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="608" y="120" width="176" height="48" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="696" y="141" font-size="13.5" fill="#92400e" font-weight="bold" text-anchor="middle">Морфология</text>
+  <text x="696" y="158" font-size="13.5" fill="#92400e" font-weight="bold" text-anchor="middle">и стоп-слова</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="622" y="196">• POS-теггинг</text>
+    <text x="622" y="224">• Лемматизация</text>
+    <text x="622" y="252">• Стемминг</text>
+    <text x="622" y="280">• Стоп-слова</text>
+  </g>
+
+  <line x1="784" y1="226" x2="796" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="800" y="120" width="176" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="800" y="120" width="176" height="48" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="888" y="141" font-size="13.5" fill="#5b21b6" font-weight="bold" text-anchor="middle">Исправление</text>
+  <text x="888" y="158" font-size="13.5" fill="#5b21b6" font-weight="bold" text-anchor="middle">ошибок</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="814" y="196">• Опечатки</text>
+    <text x="814" y="224">• Левенштейн</text>
+    <text x="814" y="252">• Биграммы, Жаккар</text>
+    <text x="814" y="280">• Контекст</text>
+  </g>
+
+  <line x1="976" y1="226" x2="988" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="992" y="120" width="176" height="212" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="992" y="120" width="176" height="48" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="1080" y="150" font-size="13.5" fill="#115e59" font-weight="bold" text-anchor="middle">Векторизация</text>
+  <g font-size="12.5" fill="#334155">
+    <text x="1006" y="196">• One-hot</text>
+    <text x="1006" y="224">• TF-IDF / BM25</text>
+    <text x="1006" y="252">• Эмбеддинги</text>
+    <text x="1006" y="280">• Признаки модели</text>
+  </g>
+
+  <rect x="32" y="376" width="552" height="178" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="52" y="408" font-size="15" fill="#0f172a" font-weight="bold">Зависимость от задачи</text>
+  <g font-size="13" fill="#334155">
+    <text x="52" y="442">• Тональность: важны отрицания, частицы, пунктуация.</text>
+    <text x="52" y="470">• NER: важны регистр и границы слов.</text>
+    <text x="52" y="498">• Перевод: субсловная токенизация и регистр.</text>
+    <text x="52" y="526">• Поиск: нормализация и лемматизация снижают словарь.</text>
+  </g>
+
+  <rect x="616" y="376" width="552" height="178" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="636" y="408" font-size="15" fill="#0f172a" font-weight="bold">Ограничения</text>
+  <g font-size="13" fill="#334155">
+    <text x="636" y="442">• Ошибки шагов накапливаются дальше по конвейеру.</text>
+    <text x="636" y="470">• Стемминг грубее лемматизации и даёт не-слова.</text>
+    <text x="636" y="498">• Удаление стоп-слов может исказить смысл.</text>
+    <text x="636" y="526">• Не все шаги обязательны: состав зависит от задачи.</text>
+  </g>
+
+</svg>

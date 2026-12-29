@@ -1,11 +1,11 @@
-1. Задачи обработки естественного языка (Сава)
-2. Действия над текстом (Сава)
-3. Токенизация текста: (Сава)
-    - BPE (Byte Pair Encoding) (Сава)
-    - WordPiece (Сава)
-    - Unigram (Сава)
-    - SentencePiece (Сава)
-4. Языковая модель (биграммная, n-граммная) (Сава)
+1. [Задачи обработки естественного языка](билеты/1_nlp_tasks.md) (Сава)
+2. [Действия над текстом](билеты/2_text_actions.md) (Сава)
+3. [Токенизация текста](билеты/3_tokenization.md) (Сава)
+    - [BPE (Byte Pair Encoding)](билеты/3.1_bpe.md) (Сава)
+    - [WordPiece](билеты/3.2_wordpiece.md) (Сава)
+    - [Unigram (ULM)](билеты/3.3_unigram.md) (Сава)
+    - [SentencePiece](билеты/3.4_sentencepiece.md) (Сава)
+4. [Языковая модель (биграммная, n-граммная)](билеты/4_language_model.md) (Сава)
 5. Методы построения эмбеддингов слов, текста:
     - [One-hot encoding](билеты/5.1_one_hot_encoding.md) (Марк)
     - Модель tf-idf (разновидности: BM25 и другие) (Сава)
@@ -52,7 +52,7 @@
 
 | Раздел | Билеты | Конспекты |
 | --- | --- | --- |
-| [эмбединги](<материалы с moodle/Эмбединги/темы.md>) | 5 (частично: one-hot, Word2Vec, GloVe, FastText), 6–8 (основы нейросетей) | [Кодирование слов](<материалы с moodle/Эмбединги/Кодирование слов.md>), [Speech and Language Processing. Neural Networks](<материалы с moodle/Эмбединги/Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All.md>) ([перевод на русский](<материалы с moodle/Эмбединги/Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All (перевод на русский).md>)) |
+| [эмбединги](<материалы с moodle/Эмбединги/темы.md>) | 3.1, 5 (частично: one-hot, Word2Vec, GloVe, FastText), 6–8 (основы нейросетей) | [Кодирование слов](<материалы с moodle/Эмбединги/Кодирование слов.md>), [BPE](<материалы с moodle/Эмбединги/BPE.md>), [Speech and Language Processing. Neural Networks](<материалы с moodle/Эмбединги/Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All.md>) ([перевод на русский](<материалы с moodle/Эмбединги/Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All (перевод на русский).md>)) |
 | [LSTM и Transformer](<материалы с moodle/LSTM и Transformer/темы.md>) | 5.6–5.8, 6.1–6.3, 7, 8 | [Рекуррентная сеть](<материалы с moodle/LSTM и Transformer/Рекуррентная сеть.md>), [Трансформер](<материалы с moodle/LSTM и Transformer/Трансформер.md>) |
 | [Большие языковые модели](<материалы с moodle/Большие языковые модели/темы.md>) | 14.1–14.4, «Проблемы и ограничения» | [LLM (Large Language Model)](<материалы с moodle/Большие языковые модели/LLM (Large Language Model).md>) |
 | [информационный поиск](<материалы с moodle/Информационный поиск/темы.md>) | 9–13 | [Информационный поиск](<материалы с moodle/Информационный поиск/Информационный поиск.md>), [Индексы](<материалы с moodle/Информационный поиск/Индексы.md>), [Метрики](<материалы с moodle/Информационный поиск/Метрики.md>), [Модель_Яндекс](<материалы с moodle/Информационный поиск/Модель_Яндекс.md>) |
