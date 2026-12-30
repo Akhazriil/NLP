@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">Модель FastText</text>
+  <text x="40" y="70" font-size="14" fill="#475569">Символьные N-граммы, суммы векторов подслов и обучение CBOW (Continuous Bag of Words)</text>
+
+  <rect x="40" y="118" width="190" height="102" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="118" width="190" height="36" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="135" y="141" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Корпус</text>
+  <text x="135" y="180" font-size="13" fill="#334155" text-anchor="middle">слова и словоформы</text>
+  <text x="135" y="202" font-size="13" fill="#334155" text-anchor="middle">словарь V слов</text>
+
+  <line x1="230" y1="169" x2="254" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="258" y="118" width="218" height="102" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="258" y="118" width="218" height="36" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="367" y="141" font-size="14" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Символьные N-граммы</text>
+  <text x="367" y="180" font-size="13" fill="#334155" text-anchor="middle">длины 3–6, границы &lt; &gt;</text>
+  <text x="367" y="202" font-size="13" fill="#334155" text-anchor="middle">&lt;ко, кот, оти, тик, ик&gt;</text>
+
+  <line x1="476" y1="169" x2="500" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="504" y="118" width="218" height="102" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="504" y="118" width="218" height="36" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="613" y="141" font-size="14" fill="#92400e" font-weight="bold" text-anchor="middle">Векторы N-грамм</text>
+  <text x="613" y="180" font-size="13" fill="#334155" text-anchor="middle">v(g) — вектор подслова</text>
+  <text x="613" y="202" font-size="13" fill="#334155" text-anchor="middle">хеш-таблица параметров</text>
+
+  <line x1="722" y1="169" x2="746" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="750" y="118" width="214" height="102" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="750" y="118" width="214" height="36" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="857" y="141" font-size="14" fill="#5b21b6" font-weight="bold" text-anchor="middle">Сумма векторов</text>
+  <text x="857" y="180" font-size="13" fill="#334155" text-anchor="middle">v(w) = Σ v(g)</text>
+  <text x="857" y="202" font-size="13" fill="#334155" text-anchor="middle">по N-граммам слова w</text>
+
+  <line x1="964" y1="169" x2="988" y2="169" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="992" y="118" width="168" height="102" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="992" y="118" width="168" height="36" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1076" y="141" font-size="14" fill="#166534" font-weight="bold" text-anchor="middle">CBOW</text>
+  <text x="1076" y="180" font-size="13" fill="#334155" text-anchor="middle">контекст → слово</text>
+  <text x="1076" y="202" font-size="13" fill="#334155" text-anchor="middle">эмбеддинг слова</text>
+
+  <rect x="40" y="270" width="550" height="314" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="270" width="550" height="44" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="60" y="298" font-size="15" fill="#1e3a8a" font-weight="bold">Подслово и слово вне словаря (OOV)</text>
+  <g font-size="13.5" fill="#334155">
+    <text x="60" y="342">котик:  &lt;ко + кот + оти + тик + ик&gt;</text>
+    <text x="60" y="368">котика: &lt;ко + кот + оти + тик + ика + ка&gt;</text>
+    <text x="60" y="394">(четыре общие 3-граммы из пяти и шести)</text>
+    <text x="60" y="430">v(котик)  = (0.45, 0.65)</text>
+    <text x="60" y="456">v(котика) = (0.45, 0.95)   — слова нет в словаре</text>
+    <text x="60" y="492">cos(v(котик), v(котика)) ≈ 0.9869</text>
+    <text x="60" y="528">OOV получает вектор из известных N-грамм</text>
+    <text x="60" y="558">редкие словоформы делят подслова с частыми</text>
+  </g>
+
+  <rect x="614" y="270" width="546" height="314" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="614" y="270" width="546" height="44" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="634" y="298" font-size="15" fill="#92400e" font-weight="bold">Обучение CBOW и свойства</text>
+  <g font-size="13.5" fill="#334155">
+    <text x="634" y="342">1. Слово → сумма векторов его N-грамм:</text>
+    <text x="660" y="366">v(c) = Σ v(g),  3 ≤ n ≤ 6</text>
+    <text x="634" y="398">2. Контекст → скрытый вектор:</text>
+    <text x="660" y="422">h = (1/|C|) Σ v(c)</text>
+    <text x="634" y="454">3. Softmax по словарю предсказывает слово;</text>
+    <text x="660" y="478">цель — максимизировать log P(w_t | C)</text>
+    <text x="634" y="512">4. Обновляются векторы N-грамм контекста</text>
+    <text x="660" y="536">и выходные векторы слов словаря.</text>
+    <text x="634" y="566">Ограничения: статичность, шум суммы, коллизии хешей.</text>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="26" fill="#0f172a" font-weight="bold">Модель tf-idf и BM25</text>
+  <text x="40" y="70" font-size="14" fill="#475569">Взвешивание терминов, ранжирование документов и оценка близости к запросу</text>
+
+  <rect x="40" y="118" width="196" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="118" width="196" height="36" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="138" y="141" font-size="14" fill="#334155" font-weight="bold" text-anchor="middle">Коллекция</text>
+  <text x="138" y="180" font-size="13" fill="#334155" text-anchor="middle">N документов</text>
+  <text x="138" y="202" font-size="13" fill="#334155" text-anchor="middle">токенизация и словарь</text>
+
+  <line x1="236" y1="170" x2="260" y2="170" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="264" y="118" width="220" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="264" y="118" width="220" height="36" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="374" y="141" font-size="14" fill="#1e3a8a" font-weight="bold" text-anchor="middle">Частоты терминов</text>
+  <text x="374" y="180" font-size="13" fill="#334155" text-anchor="middle">tf(t, d), n_t, N</text>
+  <text x="374" y="202" font-size="13" fill="#334155" text-anchor="middle">инвертированный индекс</text>
+
+  <line x1="484" y1="170" x2="508" y2="170" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="512" y="118" width="230" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="512" y="118" width="230" height="36" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="627" y="141" font-size="14" fill="#92400e" font-weight="bold" text-anchor="middle">TF-IDF</text>
+  <text x="627" y="180" font-size="13" fill="#334155" text-anchor="middle">w(t,d) = tf / max_tf · IDF</text>
+  <text x="627" y="202" font-size="13" fill="#334155" text-anchor="middle">IDF = log(N / n_t)</text>
+
+  <line x1="742" y1="170" x2="766" y2="170" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="770" y="118" width="230" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="770" y="118" width="230" height="36" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="885" y="141" font-size="14" fill="#5b21b6" font-weight="bold" text-anchor="middle">Векторы и близость</text>
+  <text x="885" y="180" font-size="13" fill="#334155" text-anchor="middle">вектор документа и запроса</text>
+  <text x="885" y="202" font-size="13" fill="#334155" text-anchor="middle">косинусная близость</text>
+
+  <line x1="1000" y1="170" x2="1024" y2="170" stroke="#2563eb" stroke-width="2" marker-end="url(#ah-blue)"/>
+
+  <rect x="1028" y="118" width="132" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="1028" y="118" width="132" height="36" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1094" y="141" font-size="13.5" fill="#166534" font-weight="bold" text-anchor="middle">Ранжирование</text>
+  <text x="1094" y="180" font-size="13" fill="#334155" text-anchor="middle">выдача по</text>
+  <text x="1094" y="202" font-size="13" fill="#334155" text-anchor="middle">убыванию score</text>
+
+  <rect x="40" y="276" width="552" height="290" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="276" width="552" height="44" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="60" y="304" font-size="15" fill="#92400e" font-weight="bold">Okapi BM25</text>
+  <g font-size="13.5" fill="#334155">
+    <text x="60" y="350">sim(d, q) = Σ idf(q_t) · tf_t · (k₁ + 1) /</text>
+    <text x="86" y="376">/ [tf_t + k₁ · (1 − b + b · |d| / avg|d|)]</text>
+    <text x="60" y="414">idf(q_t) = log((N − n_t + 0.5) / (n_t + 0.5))</text>
+    <text x="60" y="452">k₁ управляет насыщением частоты tf</text>
+    <text x="60" y="480">b управляет нормировкой длины документа</text>
+    <text x="60" y="508">BM11: b = 1; BM15: b = 0</text>
+    <text x="60" y="536">в лекции: k₁ = 20, b = 0.75</text>
+  </g>
+
+  <rect x="616" y="276" width="544" height="290" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="616" y="276" width="544" height="44" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="636" y="304" font-size="15" fill="#1e3a8a" font-weight="bold">Варианты и расширения</text>
+  <g font-size="13.5" fill="#334155">
+    <text x="636" y="350">TF: бинарная, логарифмическая (1 + log tf), нормировка</text>
+    <text x="636" y="378">IDF: log(N/n_t), сглаженная, BM25-IDF</text>
+    <text x="636" y="414">BM25+: добавка к оценке для малых совпадений</text>
+    <text x="636" y="442">BM25F: веса по полям документа</text>
+    <text x="636" y="478">RRF: объединение рангов разных поисковиков</text>
+    <text x="636" y="504">RRF(d) = Σ 1 / (k + r(d)), k ≈ 60</text>
+    <text x="636" y="540">Ограничения: нет семантики, зависимость от коллекции</text>
+  </g>
+</svg>
